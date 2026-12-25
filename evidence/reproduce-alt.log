@@ -1,0 +1,5 @@
+$ D:\node\node.EXE scripts/reproduce.mjs
+# cwd: <workspace-alt>
+# exit: 0
+
+all reproduction checks passed

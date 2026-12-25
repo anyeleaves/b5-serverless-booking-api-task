@@ -1,0 +1,8 @@
+$ C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe verifier/e2e/browser_test.py
+# cwd: <repo>
+# exit: 0
+
+PASS browser smoke test
+  date sent: 2027-01-05
+  page slot ids: 20 unique: 20
+  retry keys equal: True

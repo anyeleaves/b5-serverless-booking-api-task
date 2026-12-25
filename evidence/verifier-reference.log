@@ -1,0 +1,26 @@
+$ D:\node\node.EXE verifier/run.mjs
+# cwd: <repo>
+# exit: 0
+
+✔ health endpoint and static page are reachable (227.9297ms)
+✔ services search and sorting are preserved (35.1582ms)
+✔ every returned slot belongs to the requested local date for many time zones (618.9241ms)
+✔ slot query validation rejects bad dates, time zones, limits, and services (76.9619ms)
+✔ cursor pagination covers every slot once and in stable order (390.9476ms)
+✔ idempotency: retries replay, conflicts do not duplicate, and missing key is rejected (209.4807ms)
+✔ concurrent bookings serialize: same key creates one, different keys create exactly one (171.5004ms)
+✔ auth, listing isolation, cancel ownership, and slot release regressions (122.1432ms)
+✔ client forwards the calendar date unchanged and forwards cursor/tz/limit (110.3991ms)
+✔ client sends the Idempotency-Key and auth headers on booking (1.1607ms)
+✔ client surfaces API errors with status and code (0.6903ms)
+✔ handler modules themselves implement local-date filtering (100.4543ms)
+✔ handler modules themselves implement cursor pagination (67.3605ms)
+✔ handler modules themselves require and honor Idempotency-Key (63.9666ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2005.7074

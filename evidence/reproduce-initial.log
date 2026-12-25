@@ -1,0 +1,8 @@
+$ D:\node\node.EXE scripts/reproduce.mjs
+# cwd: <workspace-initial>
+# exit: 1
+
+reproduced defects:
+- timezone filter: status=200, earlySlot=false, allLocalDate=false
+- cursor pagination: second page missing or repeats the first page
+- Idempotency-Key retry: missing, rejected, or returned a different appointment

@@ -1,0 +1,64 @@
+$ D:\node\node.EXE --test tests/visible.test.mjs
+# cwd: <workspace-initial>
+# exit: 1
+
+✔ existing service search and price sort keeps working (19.316ms)
+✔ existing appointment endpoints require authentication (0.47ms)
+✖ slots are filtered by the requested local calendar date (1.3571ms)
+✖ cursor pagination returns a different, non-overlapping next page (1.1927ms)
+✖ retrying a booking with the same Idempotency-Key returns the same appointment (29.6354ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 2
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 174.4774
+
+✖ failing tests:
+
+test at tests\visible.test.mjs:53:1
+✖ slots are filtered by the requested local calendar date (1.3571ms)
+  AssertionError [ERR_ASSERTION]: the 00:30 Asia/Shanghai slot must be included on 2027-01-05
+      at TestContext.<anonymous> (file:///<workspace-initial>/tests/visible.test.mjs:63:10)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\visible.test.mjs:72:1
+✖ cursor pagination returns a different, non-overlapping next page (1.1927ms)
+  AssertionError [ERR_ASSERTION]: second page must not repeat the first page
+      at TestContext.<anonymous> (file:///<workspace-initial>/tests/visible.test.mjs:96:10)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\visible.test.mjs:102:1
+✖ retrying a booking with the same Idempotency-Key returns the same appointment (29.6354ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(second.status === 200 || second.status === 201)
+  
+      at TestContext.<anonymous> (file:///<workspace-initial>/tests/visible.test.mjs:130:10)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

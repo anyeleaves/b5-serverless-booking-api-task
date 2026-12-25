@@ -1,0 +1,15 @@
+$ C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe verifier/e2e/browser_test.py
+# cwd: <repo>
+# exit: 1
+
+
+[stderr]
+FAIL browser smoke test: wrong date sent: http://127.0.0.1:54387/api/slots?serviceId=svc_001&date=2027-01-04&tz=Asia%2FShanghai&limit=10
+Traceback (most recent call last):
+  File "<repo>\verifier\e2e\browser_test.py", line 190, in <module>
+    main()
+    ~~~~^^
+  File "<repo>\verifier\e2e\browser_test.py", line 101, in main
+    assert query.get("date") == ["2027-01-05"], f"wrong date sent: {response_url}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: wrong date sent: http://127.0.0.1:54387/api/slots?serviceId=svc_001&date=2027-01-04&tz=Asia%2FShanghai&limit=10

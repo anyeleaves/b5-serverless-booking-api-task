@@ -1,0 +1,17 @@
+$ D:\node\node.EXE --test tests/visible.test.mjs
+# cwd: <workspace-alt>
+# exit: 0
+
+✔ existing service search and price sort keeps working (21.9603ms)
+✔ existing appointment endpoints require authentication (0.5103ms)
+✔ slots are filtered by the requested local calendar date (49.4133ms)
+✔ cursor pagination returns a different, non-overlapping next page (67.5841ms)
+✔ retrying a booking with the same Idempotency-Key returns the same appointment (58.3168ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 332.2904
