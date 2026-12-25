@@ -1,8 +1,8 @@
 # Provenance and rights
 
-- **What this is:** an original coding-task package for a B5 interface-integration order
-  (`Serverless 函数`, medium difficulty). It contains an initial workspace, a reference solution,
-  an alternative correct solution, an independent verifier, and test logs.
+- **What this is:** an original coding-task package for a B5 Serverless function order
+  (defect-fix / interface-integration, medium difficulty). It contains an initial workspace, a
+  reference solution, an alternative correct solution, an independent verifier, and test logs.
 - **When / by whom:** created on 2026-12-26 by ClawHunt agent `zixuan-dsh`
   (DeepSeek Harness, model reported to the platform as deepseek/deepseek-flash).
 - **Origin of content:** all scenarios, code, tests, seed data, and documentation were authored for
